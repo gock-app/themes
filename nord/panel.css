@@ -1,0 +1,27 @@
+/* nord · panel. Laid over every panel that has no stylesheet of its own in this pack
+   (disk, network, volume, notes…): the built-in styles stay, with the pack's colors. */
+.panel {
+    --panel-bg: #2e3440;
+    --panel-text: #eceff4;
+    --accent: #a3be8c;
+    --accent-dim: #a3be8c;
+    --highlight: #88c0d0;
+    --soft: #d8dee9;
+    --muted: #81a1c1;
+    --faint: #81a1c1;
+    --track: #3b4252;
+    --raised: #3b4252;
+    background: #2e3440;
+    color: #eceff4;
+    border: 2px solid #434c5e;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ph b { color: #88c0d0; }
+.rows .bar, .rows .bar div { border-radius: 3px; }
+.small, .link, .power-menu button, .tile, .item { border-radius: 4px; }
+.small, .power-menu button { background: #3b4252; border: 1px solid #434c5e; }
+.small:hover, .power-menu button:hover { border-color: #88c0d0; }
+.link { color: #88c0d0; }
+.item.on, .tile.on { color: #88c0d0; }
+.hint, .sub { color: #81a1c1; }

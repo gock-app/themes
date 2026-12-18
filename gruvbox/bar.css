@@ -1,0 +1,21 @@
+/* gruvbox · bar. Laid over the bar's own style, only on the bars that pick this pack;
+   the global styles\bar.css still comes after it. */
+.bar {
+    --panel: #282828;
+    --text: #ebdbb2;
+    font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+    border-bottom: 2px solid #504945;
+}
+.bar.edge-bottom { border-bottom: 0; border-top: 2px solid #504945; }
+
+.w { padding: 0 8px; border-radius: 3px; }
+.w:hover { background: #3c3836; }
+
+.w.cpu .glyph, .w.cpu .text { color: #fb4934; }
+.w.ram .glyph, .w.ram .text { color: #fabd2f; }
+.w.clock .text { color: #fe8019; font-weight: 700; }
+.w.claude .text { color: #8ec07c; }
+
+.w.muted { opacity: 0.5; }
+.w.busy { color: #fb4934; }
+.w.ringing { background: #d79921; color: #282828; }

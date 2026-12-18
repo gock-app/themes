@@ -1,0 +1,27 @@
+/* gruvbox · panel. Laid over every panel that has no stylesheet of its own in this pack
+   (disk, network, volume, notes…): the built-in styles stay, with the pack's colors. */
+.panel {
+    --panel-bg: #282828;
+    --panel-text: #ebdbb2;
+    --accent: #b8bb26;
+    --accent-dim: #b8bb26;
+    --highlight: #fabd2f;
+    --soft: #a89984;
+    --muted: #928374;
+    --faint: #928374;
+    --track: #3c3836;
+    --raised: #3c3836;
+    background: #282828;
+    color: #ebdbb2;
+    border: 2px solid #504945;
+    border-radius: 4px;
+    font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+.ph b { color: #fabd2f; }
+.rows .bar, .rows .bar div { border-radius: 1px; }
+.small, .link, .power-menu button, .tile, .item { border-radius: 2px; }
+.small, .power-menu button { background: #3c3836; border: 1px solid #504945; }
+.small:hover, .power-menu button:hover { border-color: #fabd2f; }
+.link { color: #fabd2f; }
+.item.on, .tile.on { color: #fabd2f; }
+.hint, .sub { color: #928374; }

@@ -1,0 +1,34 @@
+/* nord · media, cassette. A variation of the pack: a tape deck: the cover, the track and two reels. */
+.media {
+    --panel-bg: #2e3440;
+    --panel-text: #eceff4;
+    --accent: #ebcb8b;
+    --raised: #3b4252;
+    gap: 0;
+    background: #2e3440;
+    color: #eceff4;
+    border: 2px solid #434c5e;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.coverbg { display: none; }
+.top { display: flex; gap: 16px; }
+.cover { width: 116px; height: 116px; flex: none; object-fit: cover; background: #3b4252; border: 1px solid #434c5e; border-radius: 4px; }
+.info { flex: 1; min-width: 0; display: flex; flex-direction: column; padding-top: 6px; }
+.title { color: #88c0d0; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.artist { margin-top: 10px; color: #d8dee9; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.controls { margin-top: auto; display: flex; align-items: center; gap: 10px; }
+.i-pause, body.playing .i-play { display: none; }
+body.playing .i-pause { display: block; }
+button.big { border: 1px solid #434c5e; }
+.times { display: flex; justify-content: space-between; margin-top: 12px; color: #81a1c1; font-size: 12px; font-variant-numeric: tabular-nums; }
+.seek { flex: none; position: relative; height: 6px; margin-top: 8px; background: #3b4252; border-radius: 3px; cursor: pointer; }
+.seek::before { content: ""; position: absolute; inset: -6px 0; }
+.fill { height: 100%; background: #ebcb8b; border-radius: 3px; }
+.top { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: center; padding: 10px 12px; background: #3b4252; border: 1px solid #434c5e; border-radius: 6px; }
+.cover { width: 64px; height: 64px; }
+.info { padding: 0; }
+.artist { margin-top: 3px; }
+.controls { margin-top: 4px; }
+.top::after { content: ""; grid-column: 1 / -1; justify-self: center; width: 46%; height: 24px; border: 1px solid #434c5e; border-radius: 12px;
+    background: radial-gradient(circle at 22% 50%, #2e3440 4px, #ebcb8b 5px 8px, transparent 9px), radial-gradient(circle at 78% 50%, #2e3440 4px, #ebcb8b 5px 8px, transparent 9px), #2e3440; }

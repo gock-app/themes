@@ -1,0 +1,48 @@
+/* nord · control center. Replaces the built-in look: the tiles, sliders,
+   power menu and the mini player are all styled here; the tiles are a list. */
+.control {
+    --panel-bg: #2e3440;
+    --panel-text: #eceff4;
+    --accent: #a3be8c;
+    --highlight: #88c0d0;
+    --raised: #3b4252;
+    background: #2e3440;
+    color: #eceff4;
+    border: 2px solid #434c5e;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.control .unpicked { display: none !important; }
+.power-menu { display: none; gap: 6px; flex-wrap: wrap; }
+.power-menu.open { display: flex; }
+.power-menu button { background: #3b4252; border: 1px solid #434c5e; border-radius: 4px; }
+#cBrightRow { gap: 14px; }
+#cBrightRow > div { display: flex; flex-direction: column; gap: 6px; }
+.bright-name { padding-left: 2px; color: #d8dee9; font-size: 12px; line-height: 1.2; }
+.tiles { display: grid; grid-template-columns: 1fr; gap: 2px; }
+.tile {
+    all: unset;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: default;
+}
+.tile .g { font-size: 15px; color: #81a1c1; }
+.tile .tl { flex: 1; }
+.tile .ts { display: block; color: #81a1c1; font-size: 11px; }
+.tile:hover { background: #3b4252; }
+.tile.on { background: #3b4252; color: #88c0d0; }
+.tile.on .g { color: #88c0d0; }
+.sliders, .extras { display: flex; flex-direction: column; gap: 10px; }
+.slider .g { color: #81a1c1; }
+.slider .val { color: #d8dee9; }
+.selects { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.selects label { display: flex; flex-direction: column; gap: 4px; color: #81a1c1; font-size: 11px; }
+.selects select { background: #3b4252; color: #eceff4; border: 1px solid #434c5e; border-radius: 4px; padding: 4px; }
+.mini { display: flex; align-items: center; gap: 4px; padding: 8px; background: #3b4252; border: 1px solid #434c5e; border-radius: 4px; }
+.mini-text { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: 12px; }
+.mini-text b, .mini-text span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini-text span { color: #81a1c1; }

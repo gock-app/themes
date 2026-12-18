@@ -1,0 +1,10 @@
+{
+  "name": "Nord",
+  "background": "solid", "backgroundColor": "#3b4252", "backgroundAlpha": 85,
+  "blur": false, "bandBackground": "none", "bandColor": "#000000", "bandAlpha": 0, "bandBlur": false,
+  "iconSpacing": 12, "indicatorColor": "#88c0d0",
+  "hoverEffect": "none", "clickEffect": "none", "launchAnimation": "none",
+  "panelColor": "#3b4252", "panelTextColor": "#eceff4", "accentColor": "#88c0d0", "highlightColor": "#88c0d0",
+  "pack": "nord",
+  "bar": {"background": "solid", "backgroundColor": "#2e3440", "backgroundAlpha": 92, "textColor": "#eceff4"}
+}

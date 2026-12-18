@@ -1,0 +1,10 @@
+{
+  "name": "Tokyo Night",
+  "background": "solid", "backgroundColor": "#16161e", "backgroundAlpha": 85,
+  "blur": false, "bandBackground": "none", "bandColor": "#000000", "bandAlpha": 0, "bandBlur": false,
+  "iconSpacing": 12, "indicatorColor": "#7aa2f7",
+  "hoverEffect": "none", "clickEffect": "none", "launchAnimation": "none",
+  "panelColor": "#16161e", "panelTextColor": "#c0caf5", "accentColor": "#7aa2f7", "highlightColor": "#7aa2f7",
+  "pack": "tokyo-night",
+  "bar": {"background": "solid", "backgroundColor": "#1a1b26", "backgroundAlpha": 92, "textColor": "#c0caf5"}
+}

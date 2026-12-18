@@ -1,0 +1,35 @@
+/* nord · media, compact. A variation of the pack: a small cover, the buttons under the title. */
+.media {
+    --panel-bg: #2e3440;
+    --panel-text: #eceff4;
+    --accent: #ebcb8b;
+    --raised: #3b4252;
+    gap: 0;
+    background: #2e3440;
+    color: #eceff4;
+    border: 2px solid #434c5e;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.coverbg { display: none; }
+.top { display: flex; gap: 16px; }
+.cover { width: 116px; height: 116px; flex: none; object-fit: cover; background: #3b4252; border: 1px solid #434c5e; border-radius: 4px; }
+.info { flex: 1; min-width: 0; display: flex; flex-direction: column; padding-top: 6px; }
+.title { color: #88c0d0; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.artist { margin-top: 10px; color: #d8dee9; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.controls { margin-top: auto; display: flex; align-items: center; gap: 10px; }
+.i-pause, body.playing .i-play { display: none; }
+body.playing .i-pause { display: block; }
+button.big { border: 1px solid #434c5e; }
+.times { display: flex; justify-content: space-between; margin-top: 12px; color: #81a1c1; font-size: 12px; font-variant-numeric: tabular-nums; }
+.seek { flex: none; position: relative; height: 6px; margin-top: 8px; background: #3b4252; border-radius: 3px; cursor: pointer; }
+.seek::before { content: ""; position: absolute; inset: -6px 0; }
+.fill { height: 100%; background: #ebcb8b; border-radius: 3px; }
+.top { align-items: center; gap: 12px; }
+.cover { width: 64px; height: 64px; }
+.info { padding-top: 0; }
+.artist { margin-top: 2px; }
+.controls { margin-top: 6px; gap: 6px; }
+.controls button { width: 28px; height: 28px; padding: 6px; }
+.controls button.big { width: 32px; height: 32px; padding: 8px; }
+.times { margin-top: 10px; }

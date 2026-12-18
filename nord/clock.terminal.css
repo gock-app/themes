@@ -1,0 +1,17 @@
+/* nord · clock, terminal. A variation of the pack: the time as a prompt. */
+.clock {
+    padding: 16px 18px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #2e3440;
+    color: #eceff4;
+    border: 2px solid #434c5e;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ck { display: none; }
+.clock-date { margin-top: 10px; color: #d8dee9; font-size: 13px; }
+.ck-terminal { display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 14px; background: #242933; border: 1px solid #434c5e; border-radius: 4px; }
+.ck-terminal-time { color: #a3be8c; font-size: 30px; }
+.ck-terminal .clock-date { margin-top: 6px; font-size: 12px; }

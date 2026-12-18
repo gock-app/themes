@@ -1,0 +1,10 @@
+{
+  "name": "Catppuccin",
+  "background": "solid", "backgroundColor": "#181825", "backgroundAlpha": 85,
+  "blur": false, "bandBackground": "none", "bandColor": "#000000", "bandAlpha": 0, "bandBlur": false,
+  "iconSpacing": 12, "indicatorColor": "#cba6f7",
+  "hoverEffect": "none", "clickEffect": "none", "launchAnimation": "none",
+  "panelColor": "#181825", "panelTextColor": "#cdd6f4", "accentColor": "#cba6f7", "highlightColor": "#cba6f7",
+  "pack": "catppuccin",
+  "bar": {"background": "solid", "backgroundColor": "#1e1e2e", "backgroundAlpha": 92, "textColor": "#cdd6f4"}
+}

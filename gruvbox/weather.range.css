@@ -1,0 +1,34 @@
+/* gruvbox · weather, range. A variation of the pack: each day with a bar from its low to its high. */
+.weather {
+    gap: 8px;
+    background: #282828;
+    color: #ebdbb2;
+    border: 2px solid #504945;
+    border-radius: 4px;
+    font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+.weather .ph b { color: #fabd2f; font-size: 14px; }
+.w-where { color: #928374; font-size: 12px; }
+.w-where:empty { display: none; }
+.w-now { display: flex; align-items: baseline; gap: 10px; }
+.w-emoji { font-size: 32px; }
+.w-temp { color: #fe8019; font-size: 34px; font-weight: 700; }
+.w-desc { color: #a89984; }
+.w-more { color: #928374; font-size: 12px; }
+.w-days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; font-size: 12px; }
+.w-day {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 0;
+    background: #3c3836;
+    border: 1px solid #504945;
+    border-radius: 3px;
+}
+.w-e { font-size: 18px; }
+.w-range { color: #8ec07c; }
+.w-range { display: none; }
+.w-days { grid-template-columns: 1fr; gap: 5px; }
+.w-day { display: grid; grid-template-columns: minmax(35px, auto) 24px 1fr minmax(58px, auto); align-items: center; gap: 8px; padding: 3px 8px; text-align: left; flex-direction: unset; }
+.w-range { display: block; height: 5px; border-radius: 1px; background: linear-gradient(to right, #3c3836 var(--range-start), #b8bb26 var(--range-start) var(--range-end), #3c3836 var(--range-end)); }
+.w-day > :last-child { text-align: right; }

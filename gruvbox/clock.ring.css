@@ -1,0 +1,22 @@
+/* gruvbox · clock, ring. A variation of the pack: the minute's seconds as a ring. */
+.clock {
+    padding: 16px 18px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #282828;
+    color: #ebdbb2;
+    border: 2px solid #504945;
+    border-radius: 4px;
+    font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+.ck { display: none; }
+.clock-date { margin-top: 10px; color: #a89984; font-size: 13px; }
+.ck-ring { display: flex; flex-direction: column; align-items: center; width: 100%; }
+.ck-circle { position: relative; width: 132px; height: 132px; }
+.ck-circle svg { width: 100%; height: 100%; fill: none; stroke-width: 5; transform: rotate(-90deg); }
+.ck-track { stroke: #3c3836; }
+.ck-arc { stroke: #fe8019; stroke-linecap: round; }
+.ck-inside { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fabd2f; font-size: 30px; font-weight: 700; line-height: 1.1; }
+.ck-inside small { color: #928374; font-size: 13px; font-weight: 400; }
+.ck-ring .clock-date { margin-top: 8px; }

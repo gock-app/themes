@@ -1,0 +1,21 @@
+/* catppuccin · bar. Laid over the bar's own style, only on the bars that pick this pack;
+   the global styles\bar.css still comes after it. */
+.bar {
+    --panel: #1e1e2e;
+    --text: #cdd6f4;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+    border-bottom: 2px solid #45475a;
+}
+.bar.edge-bottom { border-bottom: 0; border-top: 2px solid #45475a; }
+
+.w { padding: 0 8px; border-radius: 6px; }
+.w:hover { background: #313244; }
+
+.w.cpu .glyph, .w.cpu .text { color: #f38ba8; }
+.w.ram .glyph, .w.ram .text { color: #cba6f7; }
+.w.clock .text { color: #fab387; font-weight: 700; }
+.w.claude .text { color: #94e2d5; }
+
+.w.muted { opacity: 0.5; }
+.w.busy { color: #f38ba8; }
+.w.ringing { background: #b48ef0; color: #1e1e2e; }

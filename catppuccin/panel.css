@@ -1,0 +1,27 @@
+/* catppuccin · panel. Laid over every panel that has no stylesheet of its own in this pack
+   (disk, network, volume, notes…): the built-in styles stay, with the pack's colors. */
+.panel {
+    --panel-bg: #1e1e2e;
+    --panel-text: #cdd6f4;
+    --accent: #a6e3a1;
+    --accent-dim: #a6e3a1;
+    --highlight: #cba6f7;
+    --soft: #a6adc8;
+    --muted: #7f849c;
+    --faint: #7f849c;
+    --track: #313244;
+    --raised: #313244;
+    background: #1e1e2e;
+    color: #cdd6f4;
+    border: 2px solid #45475a;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ph b { color: #cba6f7; }
+.rows .bar, .rows .bar div { border-radius: 3px; }
+.small, .link, .power-menu button, .tile, .item { border-radius: 4px; }
+.small, .power-menu button { background: #313244; border: 1px solid #45475a; }
+.small:hover, .power-menu button:hover { border-color: #cba6f7; }
+.link { color: #cba6f7; }
+.item.on, .tile.on { color: #cba6f7; }
+.hint, .sub { color: #7f849c; }

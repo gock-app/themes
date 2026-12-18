@@ -1,0 +1,27 @@
+/* dracula · panel. Laid over every panel that has no stylesheet of its own in this pack
+   (disk, network, volume, notes…): the built-in styles stay, with the pack's colors. */
+.panel {
+    --panel-bg: #282a36;
+    --panel-text: #f8f8f2;
+    --accent: #50fa7b;
+    --accent-dim: #50fa7b;
+    --highlight: #bd93f9;
+    --soft: #cfcfe0;
+    --muted: #8b91b8;
+    --faint: #8b91b8;
+    --track: #343746;
+    --raised: #343746;
+    background: #282a36;
+    color: #f8f8f2;
+    border: 2px solid #44475a;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ph b { color: #bd93f9; }
+.rows .bar, .rows .bar div { border-radius: 3px; }
+.small, .link, .power-menu button, .tile, .item { border-radius: 4px; }
+.small, .power-menu button { background: #343746; border: 1px solid #44475a; }
+.small:hover, .power-menu button:hover { border-color: #bd93f9; }
+.link { color: #bd93f9; }
+.item.on, .tile.on { color: #bd93f9; }
+.hint, .sub { color: #8b91b8; }

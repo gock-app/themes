@@ -1,0 +1,10 @@
+{
+  "name": "Gruvbox",
+  "background": "solid", "backgroundColor": "#1d2021", "backgroundAlpha": 85,
+  "blur": false, "bandBackground": "none", "bandColor": "#000000", "bandAlpha": 0, "bandBlur": false,
+  "iconSpacing": 12, "indicatorColor": "#fabd2f",
+  "hoverEffect": "none", "clickEffect": "none", "launchAnimation": "none",
+  "panelColor": "#1d2021", "panelTextColor": "#ebdbb2", "accentColor": "#fabd2f", "highlightColor": "#fabd2f",
+  "pack": "gruvbox",
+  "bar": {"background": "solid", "backgroundColor": "#282828", "backgroundAlpha": 92, "textColor": "#ebdbb2"}
+}

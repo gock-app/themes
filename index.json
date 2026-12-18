@@ -1,0 +1,739 @@
+{
+  "packs": [
+    {
+      "name": "catppuccin",
+      "title": "Catppuccin",
+      "version": 1,
+      "files": [
+        {
+          "file": "bar.css",
+          "sha256": "4c932119362229e918bd7f2e678f2bf574f02a1463a94dd4af94c999ae4038ab"
+        },
+        {
+          "file": "calendar.agenda.css",
+          "sha256": "3ba4c8cf972010a7923a63ac9daae8d5139bfc393f087236e5abcae1a9631f91"
+        },
+        {
+          "file": "calendar.compact.css",
+          "sha256": "c0e34aba58a39d14ae303c5854e4a8268c7a2153f291fffe577d10789cf5804c"
+        },
+        {
+          "file": "calendar.css",
+          "sha256": "f860334328ced37a35da80b682a555b3d0fedc0662010ee1c0dfbd1adb662860"
+        },
+        {
+          "file": "calendar.highlight.css",
+          "sha256": "8d22414753c625a5898a8346a3d7a2c000b7faee7ddf9d8fc6eb45b0c0d19d06"
+        },
+        {
+          "file": "calendar.weeks.css",
+          "sha256": "0327910851f3d77012aeae4368e6efb1deef6e04259183d6ae1d5886abbed0ff"
+        },
+        {
+          "file": "calendar.year.css",
+          "sha256": "134280cdced7849ba7b4bdef62a7cdd7e27ef85175546a7388264a72dfdcac76"
+        },
+        {
+          "file": "clock.analog.css",
+          "sha256": "9e6461b8b796f9aa5ea5f04ada83abc1abb14c98b5a314b2c26b593b908df0da"
+        },
+        {
+          "file": "clock.css",
+          "sha256": "b93ab158e1968f9a51a48ea4f1dbc7274f2464b68dda076fa203a0aa69cb988a"
+        },
+        {
+          "file": "clock.flip.css",
+          "sha256": "e78f9923249c13ffa1af2efbd3f0326ffe62bf93d55a295d13ca3a3b42901aca"
+        },
+        {
+          "file": "clock.progress.css",
+          "sha256": "60ed94d0d7b9f31fb35f1debaea5bb5f9698c71d7ac0c62cfa7b6595c87d2306"
+        },
+        {
+          "file": "clock.ring.css",
+          "sha256": "3c5d2653e4389fa48577e522d52a40eaa420cb2229718412bc0efcd63a75ada3"
+        },
+        {
+          "file": "clock.stacked.css",
+          "sha256": "0e2f66a84ae38b57bfad12fcf3a68c5e99c7a243ad5551b9ca2751fd51a9377f"
+        },
+        {
+          "file": "clock.terminal.css",
+          "sha256": "75dde31f4c2321f2f266e172ff1f9b812f0fd2a88639d0fee3b765dfe83dc76b"
+        },
+        {
+          "file": "clock.tiles.css",
+          "sha256": "8ad42f43e5093c0ec7ddf8c025ae69825cff3883d957d16ad7ee31a9777afad5"
+        },
+        {
+          "file": "control.compact.css",
+          "sha256": "212c25d868edacec0678dc585ef3733fa352c3a7e2bcb7a979ba7aa6c82a3759"
+        },
+        {
+          "file": "control.css",
+          "sha256": "5bb4016d928fb8c2536b900ab8ab77a7a173a76500e7056b62d1ac285cb6fa8d"
+        },
+        {
+          "file": "control.icons.css",
+          "sha256": "e1e0da04d5d1a38aa4b6b810a0f3bee7b31ec4a86cd2a49789239dc29181d7be"
+        },
+        {
+          "file": "control.pills.css",
+          "sha256": "6d957b50f87582427ff85792bdb4189a924f3c08e1bb67a5f227a054983f7ebb"
+        },
+        {
+          "file": "media.blur.css",
+          "sha256": "c1596f304c7bcd36cf7eca0480d452ec9bc2004d61eae8213dc64157be39ec2a"
+        },
+        {
+          "file": "media.cassette.css",
+          "sha256": "7025d69f84e6110a1a7e0eeee66305df443e76904bbf52d18fa63d7f956b3c9f"
+        },
+        {
+          "file": "media.compact.css",
+          "sha256": "30acf17bfd51a1cee22a8787ac715d5b8034a18361630a51125e723a94f7e7be"
+        },
+        {
+          "file": "media.cover.css",
+          "sha256": "171b418edde43719c10f704b0b7154a1c55b0198962c831755efa457f9775600"
+        },
+        {
+          "file": "media.css",
+          "sha256": "ef0ac410bd28a15e5acc2534fd6dffbec10d36f773885c754e3d3513cca3c5f6"
+        },
+        {
+          "file": "media.minimal.css",
+          "sha256": "96b050b3c72827b6cd6f2d65d7aa6876122a4f0f29ef6cd26a98b948f49867b8"
+        },
+        {
+          "file": "media.studio.css",
+          "sha256": "5c57080385e14ca598725206e88676fa6b93a676a9d7d15460b91eca724d4583"
+        },
+        {
+          "file": "media.vinyl.css",
+          "sha256": "011384984eeca7d30f3fb5416d6b371ad61b7a6ac2ff8185d970a80364067d26"
+        },
+        {
+          "file": "panel.css",
+          "sha256": "9dd0086a292141cd1d217e3b666dc65fecc7cd30f527be2a1045dd1398b0cb5b"
+        },
+        {
+          "file": "theme.json",
+          "sha256": "c328f2ab038998fcd729c4d97fc322a13d1a2cb83f035b488bb8c18ab1f8e54c"
+        },
+        {
+          "file": "weather.css",
+          "sha256": "3096700c2ca57aa6a309ac83963c0da1e3ccc864d16da2c4e79d48f8d736bd13"
+        },
+        {
+          "file": "weather.highlight.css",
+          "sha256": "06a02e9bac2352e051fd3c16388d41ff5c3ef10461fc6636321ba879291a6c96"
+        },
+        {
+          "file": "weather.icons.css",
+          "sha256": "784954df1611b21ea991752228943145974c723cc6f19d45ccc6c230b8720386"
+        },
+        {
+          "file": "weather.list.css",
+          "sha256": "b9244eb69e38a155a9582394fb3e37d5560a1aa880238e5ef3f604d147a7e34b"
+        },
+        {
+          "file": "weather.now.css",
+          "sha256": "c1669478a7db19ca34235743deb0803657a44a4f1ad27dee4e08f7004a5dfef2"
+        },
+        {
+          "file": "weather.range.css",
+          "sha256": "25d8a8dbec66d26826b1a61684b1b38f5149566578d56681b57509cb4f5c679d"
+        }
+      ]
+    },
+    {
+      "name": "dracula",
+      "title": "Dracula",
+      "version": 1,
+      "files": [
+        {
+          "file": "bar.css",
+          "sha256": "c6afbe4c102a2b765e5573ec6dc9d10673dceb03e74415a018c3dc6001adc34a"
+        },
+        {
+          "file": "calendar.agenda.css",
+          "sha256": "c450fab0ddfcc392cefad4e4e7ab7334d5a0382b41098ddbf7b1aa98fc370eaf"
+        },
+        {
+          "file": "calendar.compact.css",
+          "sha256": "f089d105517f6ef397953cf96522e67906a6882823ad9a2967b16d0bdb16e9df"
+        },
+        {
+          "file": "calendar.css",
+          "sha256": "93ef3e55b183ff7d0cffe66644da41a712bd4cf3e57d109dc930eb28a8e57c79"
+        },
+        {
+          "file": "calendar.highlight.css",
+          "sha256": "207c0feb8576149e433156d6c48581b23d5db28441aa62b14f0ceef5611951ff"
+        },
+        {
+          "file": "calendar.weeks.css",
+          "sha256": "3d343f82dff74c6f6e594efdd03a6be6202967bbc07cd39738425b015cfb4539"
+        },
+        {
+          "file": "calendar.year.css",
+          "sha256": "388dc153b13515e0a52a6ab47e04d6e8571a92a823aa2bda015e32305596d8c3"
+        },
+        {
+          "file": "clock.analog.css",
+          "sha256": "b1cfb9ab775dfd9d7b62acc34f1a860c4779f2de9544a98d7ae4c712b5e7140e"
+        },
+        {
+          "file": "clock.css",
+          "sha256": "0b9779070ae8d403722945b1baeed1dc7a58ffaf11c713a5abd4b17293d121f1"
+        },
+        {
+          "file": "clock.flip.css",
+          "sha256": "be26eda35b08c7abd9c971a0c35d116f342fae7341d97915fb18775aa13a0061"
+        },
+        {
+          "file": "clock.progress.css",
+          "sha256": "5b49bb7db0cdbb994e9a1e68c520811a1f435ee890333eaa3b78cc14a42a5d5d"
+        },
+        {
+          "file": "clock.ring.css",
+          "sha256": "0a8a6892325c82a19857bc12ab2383c45fbd9491ab0ab5f2ed744321538f525a"
+        },
+        {
+          "file": "clock.stacked.css",
+          "sha256": "4f7eab1e016964ab2b5e5a3b28bcb1012f3fc1414ba9fc0b4cb5ce58326d91cb"
+        },
+        {
+          "file": "clock.terminal.css",
+          "sha256": "3183c569be8b1199e920546f16780725c0b9b1e2fe61dc113878409469c3ea4f"
+        },
+        {
+          "file": "clock.tiles.css",
+          "sha256": "944826bfcee327feaab0296022248c9a1919f9a72aa824e166fad0cae48f1dce"
+        },
+        {
+          "file": "control.compact.css",
+          "sha256": "dd278ecea0280735bc7d2c229eb6c125d2655cf049a297bc11c7304306bdc9b1"
+        },
+        {
+          "file": "control.css",
+          "sha256": "e64898589da4902ca9298bd72e1b03af4544603caf48a1b7e1df7c6e74a55d62"
+        },
+        {
+          "file": "control.icons.css",
+          "sha256": "c33c414f2f61dd120ec55853f5a09a7ff8998ca39a618f1635740480e72a489f"
+        },
+        {
+          "file": "control.pills.css",
+          "sha256": "506fdb3a0fcdd1cac9e2878dd583113393d94225f651c1303b65b34475a17e43"
+        },
+        {
+          "file": "media.blur.css",
+          "sha256": "66943346a85ce3ee9e8c01466418c18664805def8991f62366feeb9e886303e8"
+        },
+        {
+          "file": "media.cassette.css",
+          "sha256": "6b57878e1d8de752dae26e30380b57ec1d58dbbf00c71493b8740e854dfba6a7"
+        },
+        {
+          "file": "media.compact.css",
+          "sha256": "a8486be4c84e79b84c9faaa4e1c98ff13860ec1812b963d26f671bb927778725"
+        },
+        {
+          "file": "media.cover.css",
+          "sha256": "7ff6d51eb40dab2113bc5d2ba71d5aa568f4679f53fb87d9ce5345cfcf9234c9"
+        },
+        {
+          "file": "media.css",
+          "sha256": "ec43829012dac0484381641ce68695744cb15d74cc7ea2124e9449051201b74b"
+        },
+        {
+          "file": "media.minimal.css",
+          "sha256": "c6f5e94efaf2a23689037b5057c8e405ea47ddf9384abb2d56e92659a821ca52"
+        },
+        {
+          "file": "media.studio.css",
+          "sha256": "04c8f76be65d92df57a0ab9ca4a358f85b20fe5e05b0e8f5ec9435c0acf04925"
+        },
+        {
+          "file": "media.vinyl.css",
+          "sha256": "7e7909516be67454194dc46f27d69f9db0628db2783117593a300793ccabf072"
+        },
+        {
+          "file": "panel.css",
+          "sha256": "f47ef9dec583ed4e4de4320e47e5e699e108f3c853f3c39b4ec0faa21c0cbb90"
+        },
+        {
+          "file": "theme.json",
+          "sha256": "4747461d4c82e0b3fc7244655beea1d55002522cabb872d90b7a0aa2044c4d76"
+        },
+        {
+          "file": "weather.css",
+          "sha256": "fc8c1d467b3d091a5bee81064c364ebab72a3a4eb59f795f5b79a25e785b2be1"
+        },
+        {
+          "file": "weather.highlight.css",
+          "sha256": "ea2460250106be67f912cb296593cbe1b27cacc44c2a804673bf37953f2a97b0"
+        },
+        {
+          "file": "weather.icons.css",
+          "sha256": "47a7867615dfd594fbc01e9d936600530c6934342cb7654dcf012fe76ca6e9e2"
+        },
+        {
+          "file": "weather.list.css",
+          "sha256": "049314473ae01d6eb5bb6b5a8f8f6108e2a58b8e3631c2c51491a43def8986a6"
+        },
+        {
+          "file": "weather.now.css",
+          "sha256": "e08772cbdb6fb527370dde0e93392e3faa8de12bc12465212e33026873f44272"
+        },
+        {
+          "file": "weather.range.css",
+          "sha256": "a7169a102b0ab02c526ab98f28429771dcf881b00b6c8329a16ea6f4bc8dc704"
+        }
+      ]
+    },
+    {
+      "name": "gruvbox",
+      "title": "Gruvbox",
+      "version": 1,
+      "files": [
+        {
+          "file": "bar.css",
+          "sha256": "73031980a27fbbd1959d392718fc94d4092d15f64dba5c2ee7721a1083846f3a"
+        },
+        {
+          "file": "calendar.agenda.css",
+          "sha256": "d7eca6459ceb46f5f8b7e00bf88c1a69af08aa7a66d165b1fc233f3df9a6d97b"
+        },
+        {
+          "file": "calendar.compact.css",
+          "sha256": "baa91d8fa968414a30aec659051ddd3fdf576c60b7962e0df879844306f12da0"
+        },
+        {
+          "file": "calendar.css",
+          "sha256": "95693e9ab6ad2f3708de7ba75ad86e2488a0027d1dc013aa71683e82e89bddbc"
+        },
+        {
+          "file": "calendar.highlight.css",
+          "sha256": "ed56404043e983d856d94c7382dd10c4d4df6d850b8c221cf97c1d4e64b29310"
+        },
+        {
+          "file": "calendar.weeks.css",
+          "sha256": "ccd93affd09aeb2084a04c8d62c542d5e373f3318f5b6d09bcf3454e75676462"
+        },
+        {
+          "file": "calendar.year.css",
+          "sha256": "d1e24ad71dcb1262749837f328ead9058c846108bf81dbda8b23bcb7703b0806"
+        },
+        {
+          "file": "clock.analog.css",
+          "sha256": "a088849e1d2c1eaac6aeec929b8982b91e94203497095f4866a5321a0f012f0d"
+        },
+        {
+          "file": "clock.css",
+          "sha256": "85aec7623a7483868b5abd1afa560f2a83d7bb34be5bebb8aef49fafd0dbdcd6"
+        },
+        {
+          "file": "clock.flip.css",
+          "sha256": "15a4b4383577c0c59345846028e7b6d1faa9f5ee69d4bfe0978de451d119d6ae"
+        },
+        {
+          "file": "clock.progress.css",
+          "sha256": "e44d566194701b81a49abac24ef50c53204d4be814776af351368bc627412c3e"
+        },
+        {
+          "file": "clock.ring.css",
+          "sha256": "53815ec1a549a4be6a53642e525ac2cd1f221e1a89677660eb07e793e20a55cb"
+        },
+        {
+          "file": "clock.stacked.css",
+          "sha256": "266aff79891720c02d2f6417c508c2ea412f9e08a75b6a3ea2a0be4ddb4f0618"
+        },
+        {
+          "file": "clock.terminal.css",
+          "sha256": "d0638f1e38f8443e74773b35d39a3ce73d641da8d9464785e3fa7387d088afd5"
+        },
+        {
+          "file": "clock.tiles.css",
+          "sha256": "1005cff016911431a7bc3d67e5b241253be263427ad4818ba3b172a864e18a48"
+        },
+        {
+          "file": "control.compact.css",
+          "sha256": "e03a4e7baebb64c472dc7f01c0356293f350499918f8fcb6b4aa408654791462"
+        },
+        {
+          "file": "control.css",
+          "sha256": "2594cbdff8a8e988f82703fa81c19dcf48bb62ca7ba680f882ef74dbfa82c5e6"
+        },
+        {
+          "file": "control.icons.css",
+          "sha256": "49e974c8953e4d9694212ae75147a2fb5365583a4d92f594d85bf3fde2e1d202"
+        },
+        {
+          "file": "control.pills.css",
+          "sha256": "ea5c6a2d2d5a7cb2f1f2b4392f81569cd68390e4eb9152fc3dd13b053f6cd408"
+        },
+        {
+          "file": "media.blur.css",
+          "sha256": "b2f8312a2151540aa07d7924f24466ccb297d10a4307c9965dbf0c268b550570"
+        },
+        {
+          "file": "media.cassette.css",
+          "sha256": "f717e7a1f169ba32650c18d38946fc2af8a5f835d889e7f6448d83471fab1c2a"
+        },
+        {
+          "file": "media.compact.css",
+          "sha256": "4331bdbd61eef6c89a05a893bc2f53bf94f95bb184937407e321772ff0a9155a"
+        },
+        {
+          "file": "media.cover.css",
+          "sha256": "73c77da2e821e4302860372ca0a2fc53473beb924ee9772be325cdfc3f592be2"
+        },
+        {
+          "file": "media.css",
+          "sha256": "37de6ef3c1d267431cc9a064aab310adbbb612a1f264fc0ccf6e8d471e28706d"
+        },
+        {
+          "file": "media.minimal.css",
+          "sha256": "04218ff270ec3d296b7ed6f1be866df424817ede423c4a90d14c6c35b7b0a80c"
+        },
+        {
+          "file": "media.studio.css",
+          "sha256": "0f8a3c7dd0d3d634c2b81b280b9a4eafd2aa0bd1df1677e2368d27680796b9b6"
+        },
+        {
+          "file": "media.vinyl.css",
+          "sha256": "12bd73ace2946682b1b02dc5558cd62fdce8349aac58e82abd369b8c1b2051b2"
+        },
+        {
+          "file": "panel.css",
+          "sha256": "7bfcb822e51561f816fcbc66fcd597e5a654046c9a7d60d40acc2f159ce5139a"
+        },
+        {
+          "file": "theme.json",
+          "sha256": "8765ad3b75df3920e8a380289f8d33bfc144204bd1ad8d04947cd69eed2b5168"
+        },
+        {
+          "file": "weather.css",
+          "sha256": "23d365c514b58c46ba5d1be25d3da074a9afa49d8912bb249ad549ff79fe78ef"
+        },
+        {
+          "file": "weather.highlight.css",
+          "sha256": "a5118d44c565ebef418fac52ddaad2d0c49558a32e61c86f2b548d23ae41e1aa"
+        },
+        {
+          "file": "weather.icons.css",
+          "sha256": "77d4ce521f0bff42506f4ea42bb7f628ba9a85241569956135d32b8d1aea26a3"
+        },
+        {
+          "file": "weather.list.css",
+          "sha256": "fb2d51ff87deb3aedabdadb8adc08c8771ff48d6eafc64d361cd1c0a66f90f4f"
+        },
+        {
+          "file": "weather.now.css",
+          "sha256": "939693f7ec4bf0adb313cc60b08d6fa113e33972d527f8a52b9df5f607bed3de"
+        },
+        {
+          "file": "weather.range.css",
+          "sha256": "d98647394f54c308792b5c3aca72f9a845643680120e90ddb3f335a429de4b57"
+        }
+      ]
+    },
+    {
+      "name": "nord",
+      "title": "Nord",
+      "version": 1,
+      "files": [
+        {
+          "file": "bar.css",
+          "sha256": "c3345d8bdbe1ae89e5cc85398a1da3e22d3f23eeae318e0e97820d9841e9197b"
+        },
+        {
+          "file": "calendar.agenda.css",
+          "sha256": "40a4d1e31f13a68a126cc7e9fc8d94ad0eb84d98353373b487f44ff021ff37fd"
+        },
+        {
+          "file": "calendar.compact.css",
+          "sha256": "8122e650b1fa6ca28580089801e2d70934b4cec1618b7a4a702bd9010ffff002"
+        },
+        {
+          "file": "calendar.css",
+          "sha256": "cba460e47265ed5d61e814e86787865ee1514ed44a8976cfc5275c769a1bf76f"
+        },
+        {
+          "file": "calendar.highlight.css",
+          "sha256": "915a730dcd775d940ba00b3e715a262646fd165b854e6697d91343b3978217bc"
+        },
+        {
+          "file": "calendar.weeks.css",
+          "sha256": "62c2f122dcd750c484b3ab95f28211106339ebe5cc336ef090714595415cbaf2"
+        },
+        {
+          "file": "calendar.year.css",
+          "sha256": "011e98951bad86d4ef24f173a7d3a583f64cdc05991ba3b94f38534984ed5699"
+        },
+        {
+          "file": "clock.analog.css",
+          "sha256": "5140a053c9a509a61882fe639b122f22a0f9bb21673f336c873357d450b54c10"
+        },
+        {
+          "file": "clock.css",
+          "sha256": "b15774378c744f3d6982b74b5475bf35e06afedeca537008f5ecc4ebc281c7ea"
+        },
+        {
+          "file": "clock.flip.css",
+          "sha256": "5e5f9f904dc723d1e4808870183046c10c31e4f39a8c26f60f1def56a5b662f1"
+        },
+        {
+          "file": "clock.progress.css",
+          "sha256": "b82310520aad205e697148c21737ee3cf09c42d2266ca3ee56b28ca97cd58a5a"
+        },
+        {
+          "file": "clock.ring.css",
+          "sha256": "14fb8180571f99b20061ea6570cf6913501fee0efbf90337a623993fa699a208"
+        },
+        {
+          "file": "clock.stacked.css",
+          "sha256": "c5cbaa0243ced6fcbb683f4edde30eef79428ec613515c78c34869ebe9a6b734"
+        },
+        {
+          "file": "clock.terminal.css",
+          "sha256": "830b6f4f7083439df9fd9ff4170f513a3481ce55a06f927f0cfd111984e70e53"
+        },
+        {
+          "file": "clock.tiles.css",
+          "sha256": "add31fbb085bbb9e0ec2e618fdd3e3906aeaa6278b0c5cb4d08f343f2adace1e"
+        },
+        {
+          "file": "control.compact.css",
+          "sha256": "ab5fdd92d0dd6b4401cc2fdc1457a8dfd65a3029767bfe5f74ae7e3bffc42783"
+        },
+        {
+          "file": "control.css",
+          "sha256": "efc48a4469f0dbab464d23c0d77af1e0f0fe70631f301923c40944055890d989"
+        },
+        {
+          "file": "control.icons.css",
+          "sha256": "743466fdfd41bc1e159143bc8012342693c07abf537f0418fed33734270a7435"
+        },
+        {
+          "file": "control.pills.css",
+          "sha256": "242e8adde45d471ba63c3a74c5eb123dbf645fc4b4b97ebe08bda51072839735"
+        },
+        {
+          "file": "media.blur.css",
+          "sha256": "33971dc10528f76ce3626c53ba302c0a46bfcb719ddb77efab5daba8b5484235"
+        },
+        {
+          "file": "media.cassette.css",
+          "sha256": "551c77667601526a0212cd871bbdd51289e29ad4cfb82a6a299009d75e946fee"
+        },
+        {
+          "file": "media.compact.css",
+          "sha256": "f31b4d85674bc9cfed3cb4d1748721f6b122dbeff2a28866fe7475296df5aa6a"
+        },
+        {
+          "file": "media.cover.css",
+          "sha256": "1a47ca2e6f7ad4e5d193a17ef1aac424109b59d360c8e6df9963443c326988dd"
+        },
+        {
+          "file": "media.css",
+          "sha256": "3dcd4820c3012556bb171808daf85ea155cfa816606f627fc96e252df9e0bd14"
+        },
+        {
+          "file": "media.minimal.css",
+          "sha256": "1ea8523c5e9c0775538777918fdc1d06952764e03b84cba8480ad0b0d513270e"
+        },
+        {
+          "file": "media.studio.css",
+          "sha256": "a39499a3bd3cd0cd8de236e8cfeb4d07b378b8675b55c81c5d88658215fb231a"
+        },
+        {
+          "file": "media.vinyl.css",
+          "sha256": "ff2deb7cb26989bac2a6389593ae565cb484a3a7def5592087594905c91e6d02"
+        },
+        {
+          "file": "panel.css",
+          "sha256": "d9ae535bdabf0f9f2cbbb60221785f68cb6a59597f87531231054d8d381709d7"
+        },
+        {
+          "file": "theme.json",
+          "sha256": "0132ae9c204a1c226e6fbbaaedd9a06038bd9cf32e7b4f0b5cd016acbbc4d8d3"
+        },
+        {
+          "file": "weather.css",
+          "sha256": "32b0a2eb61bc13dfb7d9369489ffde09ab16127b8a1a614c947d6b77ce08bf61"
+        },
+        {
+          "file": "weather.highlight.css",
+          "sha256": "170fda17a01254f30ed3fca29b3b0b71b43918d3720a80f7d622265047b435ef"
+        },
+        {
+          "file": "weather.icons.css",
+          "sha256": "b0e3a85afb5bc3cbd07201d923906261ce3e3047c530bdd3dd50599f4549e7b4"
+        },
+        {
+          "file": "weather.list.css",
+          "sha256": "e0791fbad73d15839022cc6ecefe888dfb9a6134c1f5fa671e2272d3580aae0e"
+        },
+        {
+          "file": "weather.now.css",
+          "sha256": "534c478920c7a6912aba20fc01ec9a565882596e60957866090c37281f101d83"
+        },
+        {
+          "file": "weather.range.css",
+          "sha256": "61cd3f1e98417fad4a1aa73d3c1f924321b51992532209ae8156486673f00ab3"
+        }
+      ]
+    },
+    {
+      "name": "tokyo-night",
+      "title": "Tokyo Night",
+      "version": 1,
+      "files": [
+        {
+          "file": "bar.css",
+          "sha256": "43b04999c34425bdf98235c930d0be31f7fefce7fa74cd7bdcd94470dd7706b9"
+        },
+        {
+          "file": "calendar.agenda.css",
+          "sha256": "720a0a6e661274c0adc65370352a8925bcbce026d4034a595ce3f5daa63716fc"
+        },
+        {
+          "file": "calendar.compact.css",
+          "sha256": "e088ac9a4fcd71477df11713c93bcd4426b65e069064dbf7091c3398c60cc4c9"
+        },
+        {
+          "file": "calendar.css",
+          "sha256": "679bcf2750865c1c685fd9fab18700033d421d18a53d3a87ad40fbb1f208976e"
+        },
+        {
+          "file": "calendar.highlight.css",
+          "sha256": "ef607cbd23d478e16cb884165fa6a40f2ee18a4f94867e8b6c8e3d8bf51916e1"
+        },
+        {
+          "file": "calendar.weeks.css",
+          "sha256": "d121800833462e2e9ede2cd017df3a10a3a4120ebe45dec726761be89c55da20"
+        },
+        {
+          "file": "calendar.year.css",
+          "sha256": "b922542a3696ffe37792ae502ab7257818f0c4e0da7e9db95b665b833dfc1a91"
+        },
+        {
+          "file": "clock.analog.css",
+          "sha256": "23807b5065afd9bcfaea4248744b9dd7ac525c95ab8b9d1bf7f049fc2ec20746"
+        },
+        {
+          "file": "clock.css",
+          "sha256": "7bda987b0439f3e6e7832c125f6c0a4d8e42d7590f3944d2b4ed9fe2f356229a"
+        },
+        {
+          "file": "clock.flip.css",
+          "sha256": "3d6a15d4e327c59970479fe879ef8bcbf3a0c54860d5d0a6ca637beac20be1d8"
+        },
+        {
+          "file": "clock.progress.css",
+          "sha256": "3d5a10e0ee5ae25711002803c76d4a97241fd95ca4e9c9a3647ecf3b974082c4"
+        },
+        {
+          "file": "clock.ring.css",
+          "sha256": "c159f65cf37beedd517ad7c8b2f44b19bbb22e47206d5cdfc76a7f7cdbde5024"
+        },
+        {
+          "file": "clock.stacked.css",
+          "sha256": "28811187a2494cc2e79051c7caed7e0faac6f2336fd2d0fee9458b7cce97c2f9"
+        },
+        {
+          "file": "clock.terminal.css",
+          "sha256": "58c04844f9d7b5207fe2d8bf17221ed83ec445012bbab64958fd00543aff6c50"
+        },
+        {
+          "file": "clock.tiles.css",
+          "sha256": "d4560433901e949c5b26a3a29c734c1b800a6fd01b2108365be2cd9ea660e7f1"
+        },
+        {
+          "file": "control.compact.css",
+          "sha256": "0d2ab8205d30f05cf9dd9634d20e3d25bdd2d8b06ef1c41de2e51cb39103f325"
+        },
+        {
+          "file": "control.css",
+          "sha256": "0bea7b515d57b87f910671a0ad12c52f57d25a52e9528609c63050f30d863cd4"
+        },
+        {
+          "file": "control.icons.css",
+          "sha256": "39dc174f2a6f241a8d149bc5bd9ba109fdbf62b225465c7d2df6632c16164906"
+        },
+        {
+          "file": "control.pills.css",
+          "sha256": "ea2e2800e53aaeb9bd6e5a793f9e34b5aa0134073383cb8f293335cdd8214c48"
+        },
+        {
+          "file": "media.blur.css",
+          "sha256": "1fbf9c13a00af12db5c5fa68dd27ac7d317e8a200a60f92f62e9b6272b4a32e8"
+        },
+        {
+          "file": "media.cassette.css",
+          "sha256": "49635f666bff158d7e70381ba82cd3774470646cb7d810d470fa912a9d991512"
+        },
+        {
+          "file": "media.compact.css",
+          "sha256": "0dd1f802058466c40fb1973b6066aeffe0019e8bfd5fd4a63fe818138729f74f"
+        },
+        {
+          "file": "media.cover.css",
+          "sha256": "068a3d566c0693851dac58f966f46d3b11601b9b5fe6372f5f351d919b2010d3"
+        },
+        {
+          "file": "media.css",
+          "sha256": "8bc8303997a52275f3aeeec8c03130d3c2d5dfcb80f46577d0c977a0100cbc4c"
+        },
+        {
+          "file": "media.minimal.css",
+          "sha256": "21595053d0f52db622622c451199cfc2287a5661471a248bfe7fa041d1bde25d"
+        },
+        {
+          "file": "media.studio.css",
+          "sha256": "d94d59b1cb1c82925c1975fa79ea0ed049280edb2e3a6e5d8d57bda42345e2a9"
+        },
+        {
+          "file": "media.vinyl.css",
+          "sha256": "4b4968d379e0b8560adde1d3a9849d658040f0215d2653b9da2bbc2977db4f97"
+        },
+        {
+          "file": "panel.css",
+          "sha256": "8f892704db80a39e6d45f4489f466f2a13e35511e08c26a46c7152dc7f5c47f7"
+        },
+        {
+          "file": "theme.json",
+          "sha256": "5b4924edcb265fb86e721bb466baddd15c3d146294f8f3178c749768d078884c"
+        },
+        {
+          "file": "weather.css",
+          "sha256": "e583c05a73dd0fbd9054e478d9f9317294972e69f806254b3056e4f664e13372"
+        },
+        {
+          "file": "weather.highlight.css",
+          "sha256": "10c8de2350164c1f98470faa7fb0639330c7ae5573a3cdb64b333892dd77a505"
+        },
+        {
+          "file": "weather.icons.css",
+          "sha256": "4bbd6ebc01f9c14fe3d4de1b5fdb7a9ee3659c345af3eff73123b136dae851a1"
+        },
+        {
+          "file": "weather.list.css",
+          "sha256": "c47de60978bd5e4659c9467bc1a07d12f8f1e0031c132ad01f12ef2bc807f393"
+        },
+        {
+          "file": "weather.now.css",
+          "sha256": "7c502c0ff30805ac3334d758b16f405d4b43d55e221a010fa5374c257ffaae43"
+        },
+        {
+          "file": "weather.range.css",
+          "sha256": "7410c4f44d2a1ae5869420b846031996d27e1fdfbcc534d650832dc8f3dd5c40"
+        }
+      ]
+    }
+  ]
+}

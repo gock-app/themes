@@ -1,0 +1,10 @@
+{
+  "name": "Dracula",
+  "background": "solid", "backgroundColor": "#21222c", "backgroundAlpha": 85,
+  "blur": false, "bandBackground": "none", "bandColor": "#000000", "bandAlpha": 0, "bandBlur": false,
+  "iconSpacing": 12, "indicatorColor": "#bd93f9",
+  "hoverEffect": "none", "clickEffect": "none", "launchAnimation": "none",
+  "panelColor": "#21222c", "panelTextColor": "#f8f8f2", "accentColor": "#bd93f9", "highlightColor": "#bd93f9",
+  "pack": "dracula",
+  "bar": {"background": "solid", "backgroundColor": "#282a36", "backgroundAlpha": 92, "textColor": "#f8f8f2"}
+}

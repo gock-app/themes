@@ -1,0 +1,31 @@
+/* tokyo-night · media, cover. A variation of the pack: a large cover over the track. */
+.media {
+    --panel-bg: #1a1b26;
+    --panel-text: #c0caf5;
+    --accent: #ff9e64;
+    --raised: #24283b;
+    gap: 0;
+    background: #1a1b26;
+    color: #c0caf5;
+    border: 2px solid #343b58;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.coverbg { display: none; }
+.top { display: flex; gap: 16px; }
+.cover { width: 116px; height: 116px; flex: none; object-fit: cover; background: #24283b; border: 1px solid #343b58; border-radius: 4px; }
+.info { flex: 1; min-width: 0; display: flex; flex-direction: column; padding-top: 6px; }
+.title { color: #7aa2f7; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.artist { margin-top: 10px; color: #a9b1d6; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.controls { margin-top: auto; display: flex; align-items: center; gap: 10px; }
+.i-pause, body.playing .i-play { display: none; }
+body.playing .i-pause { display: block; }
+button.big { border: 1px solid #343b58; }
+.times { display: flex; justify-content: space-between; margin-top: 12px; color: #565f89; font-size: 12px; font-variant-numeric: tabular-nums; }
+.seek { flex: none; position: relative; height: 6px; margin-top: 8px; background: #24283b; border-radius: 3px; cursor: pointer; }
+.seek::before { content: ""; position: absolute; inset: -6px 0; }
+.fill { height: 100%; background: #ff9e64; border-radius: 3px; }
+.top { flex-direction: column; gap: 12px; }
+.cover { width: 100%; height: 220px; }
+.info { padding-top: 0; }
+.controls { margin-top: 12px; }

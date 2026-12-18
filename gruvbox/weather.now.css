@@ -1,0 +1,32 @@
+/* gruvbox · weather, now. A variation of the pack: only the weather now, large. */
+.weather {
+    gap: 8px;
+    background: #282828;
+    color: #ebdbb2;
+    border: 2px solid #504945;
+    border-radius: 4px;
+    font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+.weather .ph b { color: #fabd2f; font-size: 14px; }
+.w-where { color: #928374; font-size: 12px; }
+.w-where:empty { display: none; }
+.w-now { display: flex; align-items: baseline; gap: 10px; }
+.w-emoji { font-size: 32px; }
+.w-temp { color: #fe8019; font-size: 34px; font-weight: 700; }
+.w-desc { color: #a89984; }
+.w-more { color: #928374; font-size: 12px; }
+.w-days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; font-size: 12px; }
+.w-day {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 0;
+    background: #3c3836;
+    border: 1px solid #504945;
+    border-radius: 3px;
+}
+.w-e { font-size: 18px; }
+.w-range { color: #8ec07c; }
+.w-days, .w-more { display: none; }
+.w-emoji { font-size: 48px; }
+.w-temp { font-size: 52px; }

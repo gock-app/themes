@@ -1,0 +1,21 @@
+/* dracula · clock, stacked. A variation of the pack: hour over minute, the date beside. */
+.clock {
+    padding: 16px 18px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #282a36;
+    color: #f8f8f2;
+    border: 2px solid #44475a;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ck { display: none; }
+.clock-date { margin-top: 10px; color: #cfcfe0; font-size: 13px; }
+.ck-stacked { display: flex; align-items: center; justify-content: center; gap: 22px; width: 100%; }
+.ck-digits { display: flex; flex-direction: column; align-items: flex-end; color: #bd93f9; font-size: 70px; font-weight: 700; line-height: 0.95; font-variant-numeric: tabular-nums; }
+.ck-digits span:last-child { color: #ff79c6; }
+.ck-stacked .ck-side { display: flex; flex-direction: column; gap: 4px; padding-left: 20px; border-left: 2px solid #44475a; }
+.ck-stacked .ck-side .clock-date { margin: 0; }
+.ck-wday { font-size: 18px; }
+.ck-wday::first-letter { text-transform: uppercase; }

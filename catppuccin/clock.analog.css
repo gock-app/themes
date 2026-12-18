@@ -1,0 +1,25 @@
+/* catppuccin · clock, analog. A variation of the pack: it shows the analog face. */
+.clock {
+    padding: 16px 18px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #1e1e2e;
+    color: #cdd6f4;
+    border: 2px solid #45475a;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ck { display: none; }
+.ck-analog { display: flex; align-items: center; justify-content: center; gap: 22px; width: 100%; }
+.ck-dial { width: 132px; height: 132px; flex: none; fill: none; stroke-linecap: round; }
+.ck-rim { stroke: #45475a; stroke-width: 2; }
+.ck-marks { stroke: #7f849c; stroke-width: 1.5; }
+.ck-hand { stroke: #cdd6f4; }
+.ck-hand.hour { stroke-width: 4; }
+.ck-hand.minute { stroke-width: 2.5; }
+.ck-hand.second { stroke: #fab387; stroke-width: 1.2; }
+.ck-pin { fill: #fab387; }
+.ck-side { display: flex; flex-direction: column; gap: 2px; }
+.ck-side .clock-date { margin: 0; color: #a6adc8; font-size: 13px; }
+.ck-num { color: #cba6f7; font-size: 40px; font-weight: 700; line-height: 1.15; }

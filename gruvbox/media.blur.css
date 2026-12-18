@@ -1,0 +1,32 @@
+/* gruvbox · media, blur. A variation of the pack: the cover, blurred and dimmed, behind the track. */
+.media {
+    --panel-bg: #282828;
+    --panel-text: #ebdbb2;
+    --accent: #fe8019;
+    --raised: #3c3836;
+    gap: 0;
+    background: #282828;
+    color: #ebdbb2;
+    border: 2px solid #504945;
+    border-radius: 4px;
+    font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+}
+.coverbg { display: none; }
+.top { display: flex; gap: 16px; }
+.cover { width: 116px; height: 116px; flex: none; object-fit: cover; background: #3c3836; border: 1px solid #504945; border-radius: 2px; }
+.info { flex: 1; min-width: 0; display: flex; flex-direction: column; padding-top: 6px; }
+.title { color: #fabd2f; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.artist { margin-top: 10px; color: #a89984; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.artist::before { content: "$ "; color: #b8bb26; }
+.controls { margin-top: auto; display: flex; align-items: center; gap: 10px; }
+.i-pause, body.playing .i-play { display: none; }
+body.playing .i-pause { display: block; }
+button.big { border: 1px solid #504945; }
+.times { display: flex; justify-content: space-between; margin-top: 12px; color: #928374; font-size: 12px; font-variant-numeric: tabular-nums; }
+.seek { flex: none; position: relative; height: 6px; margin-top: 8px; background: #3c3836; border-radius: 1px; cursor: pointer; }
+.seek::before { content: ""; position: absolute; inset: -6px 0; }
+.fill { height: 100%; background: #fe8019; border-radius: 1px; }
+.media { overflow: hidden; background: #1d2021; }
+.coverbg[src] { display: block; position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(28px) brightness(0.45) saturate(1.2); }
+.media > :not(.coverbg) { position: relative; }
+.seek { background: rgba(235, 219, 178, 0.25); }
