@@ -1,0 +1,10 @@
+{
+  "name": "Synthwave '84",
+  "background": "solid", "backgroundColor": "#241b2f", "backgroundAlpha": 85,
+  "blur": false, "bandBackground": "none", "bandColor": "#000000", "bandAlpha": 0, "bandBlur": false,
+  "iconSpacing": 12, "indicatorColor": "#ff7edb",
+  "hoverEffect": "none", "clickEffect": "none", "launchAnimation": "none",
+  "panelColor": "#241b2f", "panelTextColor": "#ffffff", "accentColor": "#ff7edb", "highlightColor": "#ff7edb",
+  "pack": "synthwave-84",
+  "bar": {"background": "solid", "backgroundColor": "#262335", "backgroundAlpha": 92, "textColor": "#ffffff"}
+}

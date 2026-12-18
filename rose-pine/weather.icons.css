@@ -1,0 +1,37 @@
+/* rose-pine · weather, icons. A variation of the pack: today's sky in a circle, one day a row. */
+.weather {
+    gap: 8px;
+    background: #191724;
+    color: #e0def4;
+    border: 2px solid #403d52;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.weather .ph b { color: #f6c177; font-size: 14px; }
+.w-where { color: #6e6a86; font-size: 12px; }
+.w-where:empty { display: none; }
+.w-now { display: flex; align-items: baseline; gap: 10px; }
+.w-emoji { font-size: 32px; }
+.w-temp { color: #eb6f92; font-size: 34px; font-weight: 700; }
+.w-desc { color: #908caa; }
+.w-more { color: #6e6a86; font-size: 12px; }
+.w-days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; font-size: 12px; }
+.w-day {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 0;
+    background: #26233a;
+    border: 1px solid #403d52;
+    border-radius: 6px;
+}
+.w-e { font-size: 18px; }
+.w-range { color: #c4a7e7; }
+.w-range { display: none; }
+.w-now { align-items: center; gap: 12px; }
+.w-now .w-emoji { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-size: 28px; background: #26233a; border: 1px solid #403d52; }
+.w-days { grid-template-columns: 1fr; gap: 0; font-size: 13px; }
+.w-day { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 12px; padding: 4px 8px; background: none; border: 0; text-align: left; flex-direction: unset; }
+.w-day:hover { background: #26233a; }
+.w-day .w-e { order: -1; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; background: #26233a; }
+.w-day > :last-child { color: #f6c177; font-weight: 700; }

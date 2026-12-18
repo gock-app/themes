@@ -1,0 +1,27 @@
+/* rose-pine · panel. Laid over every panel that has no stylesheet of its own in this pack
+   (disk, network, volume, notes…): the built-in styles stay, with the pack's colors. */
+.panel {
+    --panel-bg: #191724;
+    --panel-text: #e0def4;
+    --accent: #9ccfd8;
+    --accent-dim: #9ccfd8;
+    --highlight: #f6c177;
+    --soft: #908caa;
+    --muted: #6e6a86;
+    --faint: #6e6a86;
+    --track: #26233a;
+    --raised: #26233a;
+    background: #191724;
+    color: #e0def4;
+    border: 2px solid #403d52;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ph b { color: #f6c177; }
+.rows .bar, .rows .bar div { border-radius: 3px; }
+.small, .link, .power-menu button, .tile, .item { border-radius: 4px; }
+.small, .power-menu button { background: #26233a; border: 1px solid #403d52; }
+.small:hover, .power-menu button:hover { border-color: #f6c177; }
+.link { color: #f6c177; }
+.item.on, .tile.on { color: #f6c177; }
+.hint, .sub { color: #6e6a86; }

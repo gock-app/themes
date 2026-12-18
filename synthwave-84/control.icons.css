@@ -1,0 +1,54 @@
+/* synthwave-84 · control, icons. A variation of the pack: each glyph in a round badge, lit when on. */
+.control {
+    --panel-bg: #262335;
+    --panel-text: #ffffff;
+    --accent: #72f1b8;
+    --highlight: #ff7edb;
+    --raised: #34294f;
+    background: #262335;
+    color: #ffffff;
+    border: 2px solid #463465;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.control .unpicked { display: none !important; }
+.power-menu { display: none; gap: 6px; flex-wrap: wrap; }
+.power-menu.open { display: flex; }
+.power-menu button { background: #34294f; border: 1px solid #463465; border-radius: 4px; }
+#cBrightRow { gap: 14px; }
+#cBrightRow > div { display: flex; flex-direction: column; gap: 6px; }
+.bright-name { padding-left: 2px; color: #b8b2d9; font-size: 12px; line-height: 1.2; }
+.tiles { display: grid; grid-template-columns: 1fr; gap: 2px; }
+.tile {
+    all: unset;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: default;
+}
+.tile .g { font-size: 15px; color: #848bbd; }
+.tile .tl { flex: 1; }
+.tile .ts { display: block; color: #848bbd; font-size: 11px; }
+.tile:hover { background: #34294f; }
+.tile.on { background: #34294f; color: #ff7edb; }
+.tile.on .g { color: #ff7edb; }
+.sliders, .extras { display: flex; flex-direction: column; gap: 10px; }
+.slider .g { color: #848bbd; }
+.slider .val { color: #b8b2d9; }
+.selects { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.selects label { display: flex; flex-direction: column; gap: 4px; color: #848bbd; font-size: 11px; }
+.selects select { background: #34294f; color: #ffffff; border: 1px solid #463465; border-radius: 4px; padding: 4px; }
+.mini { display: flex; align-items: center; gap: 4px; padding: 8px; background: #34294f; border: 1px solid #463465; border-radius: 4px; }
+.mini-text { flex: 1; min-width: 0; display: flex; flex-direction: column; font-size: 12px; }
+.mini-text b, .mini-text span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini-text span { color: #848bbd; }
+.tiles { gap: 0; }
+.tile { padding: 4px 8px; }
+.tile:hover, .tile.on { background: none; }
+.tile.on { color: #ffffff; }
+.tile .g, .slider .g { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-size: 15px; background: #34294f; border: 1px solid #463465; color: #b8b2d9; }
+.tile.on .g { background: #ff7edb; border-color: #ff7edb; color: #262335; }
+.slider { gap: 12px; padding: 0 8px; }

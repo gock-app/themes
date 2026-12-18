@@ -1,0 +1,89 @@
+/* synthwave-84 · calendar. A pack replaces the built-in style, so everything is set here.
+   Hidden parts (today in large, year, agenda) are the layouts of the built-in styles. */
+.calendar {
+    padding: 14px 16px 16px;
+    background: #262335;
+    color: #ffffff;
+    border: 2px solid #463465;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.calendar.on { display: grid !important; grid-template-columns: 1fr; align-content: start; }
+.cal-big, .cal-year, .cal-agenda { display: none; }
+
+.cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.cal-title { color: #ff7edb; font-size: 14px; font-weight: 700; }
+.cal-nav { display: flex; align-items: center; gap: 4px; }
+.cal-nav button {
+    width: 28px;
+    height: 26px;
+    padding: 5px;
+    color: #ffffff;
+    background: #34294f;
+    border: 1px solid #463465;
+    border-radius: 6px;
+}
+.cal-nav button.text { width: auto; padding: 0 10px; font: inherit; font-size: 12px; }
+.cal-nav button:hover { border-color: #ff7edb; background: #463465; }
+
+.cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 3px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+.wd { padding-bottom: 4px; color: #848bbd; font-size: 11px; line-height: 14px; }
+.wk, .cal-grid > .wd:first-child { display: none; } /* the week numbers: the weeks variation shows them */
+.day { position: relative; height: 34px; line-height: 34px; border-radius: 6px; font-size: 13px; }
+.day.out { color: #614d85; }
+.day[data-date]:not(.today):hover { background: #34294f; }
+.day.today { background: #ff7edb; color: #262335; font-weight: 700; }
+.day.picked:not(.today) { box-shadow: inset 0 0 0 1px #72f1b8; }
+.day.mark::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 3px;
+    width: 5px;
+    height: 5px;
+    margin-left: -2.5px;
+    background: #fe4450;
+}
+
+.cal-add {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    padding: 12px 16px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #1a1626;
+    border-top: 2px solid #463465;
+}
+.cal-add b { color: #72f1b8; font-size: 13px; }
+.cal-add-list { display: flex; flex-direction: column; gap: 2px; }
+.cal-add-row { display: flex; align-items: center; gap: 6px; }
+.cal-add-row input {
+    min-width: 0;
+    padding: 5px 7px;
+    color: #ffffff;
+    background: #34294f;
+    border: 1px solid #463465;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 12px;
+}
+.cal-add-row input:focus { outline: 1px solid #ff7edb; }
+#calAddTitle { flex: 1; }
+.cal-add-error { flex: 1; color: #fe4450; font-size: 11px; }
+
+.cal-agenda-row { display: flex; gap: 10px; font-size: 12px; line-height: 18px; }
+.cal-agenda-row span:first-child { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cal-agenda-row span:last-child { color: #848bbd; }
+.cal-agenda-row::before { content: "▸"; color: #fede5d; }
+.cal-x { all: unset; padding: 0 4px; color: #848bbd; font-family: "Segoe Fluent Icons", "Segoe MDL2 Assets"; font-size: 10px; }
+.cal-x:hover { color: #fe4450; }

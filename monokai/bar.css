@@ -1,0 +1,21 @@
+/* monokai · bar. Laid over the bar's own style, only on the bars that pick this pack;
+   the global styles\bar.css still comes after it. */
+.bar {
+    --panel: #272822;
+    --text: #f8f8f2;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+    border-bottom: 2px solid #49483e;
+}
+.bar.edge-bottom { border-bottom: 0; border-top: 2px solid #49483e; }
+
+.w { padding: 0 8px; border-radius: 6px; }
+.w:hover { background: #3e3d32; }
+
+.w.cpu .glyph, .w.cpu .text { color: #f92672; }
+.w.ram .glyph, .w.ram .text { color: #e6db74; }
+.w.clock .text { color: #fd971f; font-weight: 700; }
+.w.claude .text { color: #66d9ef; }
+
+.w.muted { opacity: 0.5; }
+.w.busy { color: #f92672; }
+.w.ringing { background: #b5ab4f; color: #272822; }

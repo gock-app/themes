@@ -1,0 +1,30 @@
+/* monokai · weather. Replaces the built-in look: the header, the conditions
+   and the five-day strip are all styled here. */
+.weather {
+    gap: 8px;
+    background: #272822;
+    color: #f8f8f2;
+    border: 2px solid #49483e;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.weather .ph b { color: #e6db74; font-size: 14px; }
+.w-where { color: #90908a; font-size: 12px; }
+.w-where:empty { display: none; }
+.w-now { display: flex; align-items: baseline; gap: 10px; }
+.w-emoji { font-size: 32px; }
+.w-temp { color: #fd971f; font-size: 34px; font-weight: 700; }
+.w-desc { color: #cfcfc2; }
+.w-more { color: #90908a; font-size: 12px; }
+.w-days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; font-size: 12px; }
+.w-day {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 0;
+    background: #3e3d32;
+    border: 1px solid #49483e;
+    border-radius: 6px;
+}
+.w-e { font-size: 18px; }
+.w-range { color: #66d9ef; }

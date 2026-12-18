@@ -1,0 +1,10 @@
+{
+  "name": "Rosé Pine",
+  "background": "solid", "backgroundColor": "#12101c", "backgroundAlpha": 85,
+  "blur": false, "bandBackground": "none", "bandColor": "#000000", "bandAlpha": 0, "bandBlur": false,
+  "iconSpacing": 12, "indicatorColor": "#f6c177",
+  "hoverEffect": "none", "clickEffect": "none", "launchAnimation": "none",
+  "panelColor": "#12101c", "panelTextColor": "#e0def4", "accentColor": "#f6c177", "highlightColor": "#f6c177",
+  "pack": "rose-pine",
+  "bar": {"background": "solid", "backgroundColor": "#191724", "backgroundAlpha": 92, "textColor": "#e0def4"}
+}

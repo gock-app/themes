@@ -1,0 +1,21 @@
+/* rose-pine · bar. Laid over the bar's own style, only on the bars that pick this pack;
+   the global styles\bar.css still comes after it. */
+.bar {
+    --panel: #191724;
+    --text: #e0def4;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+    border-bottom: 2px solid #403d52;
+}
+.bar.edge-bottom { border-bottom: 0; border-top: 2px solid #403d52; }
+
+.w { padding: 0 8px; border-radius: 6px; }
+.w:hover { background: #26233a; }
+
+.w.cpu .glyph, .w.cpu .text { color: #eb6f92; }
+.w.ram .glyph, .w.ram .text { color: #f6c177; }
+.w.clock .text { color: #eb6f92; font-weight: 700; }
+.w.claude .text { color: #c4a7e7; }
+
+.w.muted { opacity: 0.5; }
+.w.busy { color: #eb6f92; }
+.w.ringing { background: #d9a35e; color: #191724; }

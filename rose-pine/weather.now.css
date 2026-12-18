@@ -1,0 +1,32 @@
+/* rose-pine · weather, now. A variation of the pack: only the weather now, large. */
+.weather {
+    gap: 8px;
+    background: #191724;
+    color: #e0def4;
+    border: 2px solid #403d52;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.weather .ph b { color: #f6c177; font-size: 14px; }
+.w-where { color: #6e6a86; font-size: 12px; }
+.w-where:empty { display: none; }
+.w-now { display: flex; align-items: baseline; gap: 10px; }
+.w-emoji { font-size: 32px; }
+.w-temp { color: #eb6f92; font-size: 34px; font-weight: 700; }
+.w-desc { color: #908caa; }
+.w-more { color: #6e6a86; font-size: 12px; }
+.w-days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; font-size: 12px; }
+.w-day {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 0;
+    background: #26233a;
+    border: 1px solid #403d52;
+    border-radius: 6px;
+}
+.w-e { font-size: 18px; }
+.w-range { color: #c4a7e7; }
+.w-days, .w-more { display: none; }
+.w-emoji { font-size: 48px; }
+.w-temp { font-size: 52px; }

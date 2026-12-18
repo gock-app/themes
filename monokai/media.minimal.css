@@ -1,0 +1,31 @@
+/* monokai · media, minimal. A variation of the pack: no cover: the track, the buttons and the bar. */
+.media {
+    --panel-bg: #272822;
+    --panel-text: #f8f8f2;
+    --accent: #fd971f;
+    --raised: #3e3d32;
+    gap: 0;
+    background: #272822;
+    color: #f8f8f2;
+    border: 2px solid #49483e;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.coverbg { display: none; }
+.top { display: flex; gap: 16px; }
+.cover { width: 116px; height: 116px; flex: none; object-fit: cover; background: #3e3d32; border: 1px solid #49483e; border-radius: 4px; }
+.info { flex: 1; min-width: 0; display: flex; flex-direction: column; padding-top: 6px; }
+.title { color: #e6db74; font-size: 15px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.artist { margin-top: 10px; color: #cfcfc2; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.controls { margin-top: auto; display: flex; align-items: center; gap: 10px; }
+.i-pause, body.playing .i-play { display: none; }
+body.playing .i-pause { display: block; }
+button.big { border: 1px solid #49483e; }
+.times { display: flex; justify-content: space-between; margin-top: 12px; color: #90908a; font-size: 12px; font-variant-numeric: tabular-nums; }
+.seek { flex: none; position: relative; height: 6px; margin-top: 8px; background: #3e3d32; border-radius: 3px; cursor: pointer; }
+.seek::before { content: ""; position: absolute; inset: -6px 0; }
+.fill { height: 100%; background: #fd971f; border-radius: 3px; }
+.cover { display: none; }
+.info { padding-top: 0; }
+.artist { margin-top: 4px; }
+.controls { margin-top: 10px; justify-content: center; }
