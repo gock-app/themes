@@ -1,0 +1,32 @@
+/* pastel-powerline · weather, now. A variation of the pack: only the weather now, large. */
+.weather {
+    gap: 8px;
+    background: #1a2433;
+    color: #eef3f8;
+    border: 2px solid #33658A;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.weather .ph b { color: #FCA17D; font-size: 14px; }
+.w-where { color: #7f95a8; font-size: 12px; }
+.w-where:empty { display: none; }
+.w-now { display: flex; align-items: baseline; gap: 10px; }
+.w-emoji { font-size: 32px; }
+.w-temp { color: #DA627D; font-size: 34px; font-weight: 700; }
+.w-desc { color: #b6c7d6; }
+.w-more { color: #7f95a8; font-size: 12px; }
+.w-days { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; text-align: center; font-size: 12px; }
+.w-day {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 0;
+    background: #243245;
+    border: 1px solid #33658A;
+    border-radius: 6px;
+}
+.w-e { font-size: 18px; }
+.w-range { color: #06969A; }
+.w-days, .w-more { display: none; }
+.w-emoji { font-size: 48px; }
+.w-temp { font-size: 52px; }

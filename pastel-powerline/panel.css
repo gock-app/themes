@@ -1,0 +1,27 @@
+/* pastel-powerline · panel. Laid over every panel that has no stylesheet of its own in this pack
+   (disk, network, volume, notes…): the built-in styles stay, with the pack's colors. */
+.panel {
+    --panel-bg: #1a2433;
+    --panel-text: #eef3f8;
+    --accent: #86BBD8;
+    --accent-dim: #86BBD8;
+    --highlight: #FCA17D;
+    --soft: #b6c7d6;
+    --muted: #7f95a8;
+    --faint: #7f95a8;
+    --track: #243245;
+    --raised: #243245;
+    background: #1a2433;
+    color: #eef3f8;
+    border: 2px solid #33658A;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ph b { color: #FCA17D; }
+.rows .bar, .rows .bar div { border-radius: 3px; }
+.small, .link, .power-menu button, .tile, .item { border-radius: 4px; }
+.small, .power-menu button { background: #243245; border: 1px solid #33658A; }
+.small:hover, .power-menu button:hover { border-color: #FCA17D; }
+.link { color: #FCA17D; }
+.item.on, .tile.on { color: #FCA17D; }
+.hint, .sub { color: #7f95a8; }

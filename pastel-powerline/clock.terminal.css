@@ -1,0 +1,17 @@
+/* pastel-powerline · clock, terminal. A variation of the pack: the time as a prompt. */
+.clock {
+    padding: 16px 18px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #1a2433;
+    color: #eef3f8;
+    border: 2px solid #33658A;
+    border-radius: 10px;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+.ck { display: none; }
+.clock-date { margin-top: 10px; color: #b6c7d6; font-size: 13px; }
+.ck-terminal { display: flex; flex-direction: column; align-items: flex-start; width: 100%; padding: 14px; background: #111823; border: 1px solid #33658A; border-radius: 4px; }
+.ck-terminal-time { color: #86BBD8; font-size: 30px; }
+.ck-terminal .clock-date { margin-top: 6px; font-size: 12px; }

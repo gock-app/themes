@@ -1,0 +1,21 @@
+/* pastel-powerline · bar. Laid over the bar's own style, only on the bars that pick this pack;
+   the global styles\bar.css still comes after it. */
+.bar {
+    --panel: #1a2433;
+    --text: #eef3f8;
+    font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+    border-bottom: 2px solid #33658A;
+}
+.bar.edge-bottom { border-bottom: 0; border-top: 2px solid #33658A; }
+
+.w { padding: 0 8px; border-radius: 6px; }
+.w:hover { background: #243245; }
+
+.w.cpu .glyph, .w.cpu .text { color: #DA627D; }
+.w.ram .glyph, .w.ram .text { color: #FCA17D; }
+.w.clock .text { color: #DA627D; font-weight: 700; }
+.w.claude .text { color: #06969A; }
+
+.w.muted { opacity: 0.5; }
+.w.busy { color: #DA627D; }
+.w.ringing { background: #d98562; color: #1a2433; }
