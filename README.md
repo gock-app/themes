@@ -1,4 +1,4 @@
-# widget-themes
+# themes
 
 Packs of stylesheets for [Gock](https://github.com/lucasassuncao/gock): each folder restyles the bars and panels, and brings a theme for the gallery.
 
